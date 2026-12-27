@@ -1,2 +1,2 @@
-# V2Ray Configs - به‌روز شده در تاریخ: Sat Dec 26 20:39:58 UTC 2026
+# V2Ray Configs - به‌روز شده در تاریخ: Sun Dec 27 00:24:44 UTC 2026
 404: Not Found404: Not Found404: Not Found
